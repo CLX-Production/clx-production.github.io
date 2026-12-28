@@ -73,14 +73,15 @@ h3{font-weight:800;text-transform:uppercase;letter-spacing:.02em}
 /* award */
 .award{background:radial-gradient(ellipse at 20% 30%,rgba(243,195,74,.12),transparent 60%),var(--bg2);border-block:1px solid var(--line)}
 .award-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
-.award-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.award-photos img{border-radius:var(--r);aspect-ratio:3/4;object-fit:cover;width:100%}
-.award-photos img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
-.award-photos img:nth-child(2){aspect-ratio:1/1}
+.award-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.award-photos img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
 .award .year{font-size:clamp(4rem,10vw,7.5rem);font-weight:900;line-height:.9;background:linear-gradient(180deg,#ffe39a,#c9922a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .award h2{margin-top:8px}
 .award .meta{margin-top:18px;font-weight:700;color:#ffe7a6;letter-spacing:.06em;font-size:.85rem;text-transform:uppercase}
 .award p{color:var(--muted);margin-top:16px}
+.award-post{margin:0}
+.award-post img{width:100%;height:auto;border-radius:14px;border:1px solid rgba(243,195,74,.35);box-shadow:0 20px 50px -20px rgba(243,195,74,.35)}
+.award-post figcaption{margin-top:10px;font-size:.75rem;letter-spacing:.06em;color:var(--muted)}
 
 /* programs */
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
