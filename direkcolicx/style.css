@@ -99,3 +99,8 @@
   .quote{padding:26px}
   .clx-cta{padding:28px 22px}
 }
+
+.throwback{margin:18px 0 0}
+.throwback video{width:100%;aspect-ratio:426/196;border-radius:14px;background:#000;display:block}
+.throwback figcaption{margin-top:8px;font-size:.8rem;color:var(--muted)}
+.throwback b{color:var(--gold,#f5c542);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-right:6px}
