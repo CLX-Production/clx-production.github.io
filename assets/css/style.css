@@ -226,3 +226,13 @@ footer img{height:46px;width:auto;opacity:.9}
 @media (min-width:1001px) and (max-width:1200px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:1100px){.gr-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:700px){.intl{flex-direction:column;align-items:flex-start;gap:6px}.gr-grid{grid-template-columns:1fr}}
+
+/* partner logos */
+.logo-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:40px}
+.logo-tile{flex:0 0 calc((100% - 70px)/6)}
+.logo-tile{height:120px;display:grid;place-items:center;padding:18px 22px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid var(--line);transition:border-color .25s,transform .25s}
+.logo-tile:hover{border-color:rgba(83,198,255,.5);transform:translateY(-2px)}
+.logo-tile img{max-width:100%;max-height:72px;width:auto;height:auto;object-fit:contain}
+.logo-tile.boxed img{max-height:84px;border-radius:10px}
+@media (max-width:1000px){.logo-tile{flex-basis:calc((100% - 42px)/4)}}
+@media (max-width:560px){.logo-grid{gap:10px}.logo-tile{flex-basis:calc((100% - 20px)/3)}.logo-tile{height:84px;padding:12px}.logo-tile img{max-height:50px}.logo-tile.boxed img{max-height:60px}}
