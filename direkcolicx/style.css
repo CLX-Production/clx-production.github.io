@@ -118,3 +118,6 @@
   .qf blockquote{margin-top:-34px;padding:0 26px 32px}
   .qf .qmark{font-size:4.5rem}
 }
+
+.ev-media.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ev-media.trio img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
