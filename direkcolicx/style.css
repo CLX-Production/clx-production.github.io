@@ -17,7 +17,11 @@
 .story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
 .story-side{position:sticky;top:110px}
 .story-side img{border-radius:var(--r);margin-top:30px}
-.story-side .note{margin-top:12px;font-size:.8rem;color:var(--muted)}
+.setups{display:grid;gap:14px;margin-top:30px}
+.setups figure{margin:0;display:grid;grid-template-columns:44% 1fr;gap:14px;align-items:center;padding:10px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.setups img{margin:0!important;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px!important}
+.setups figcaption{font-size:.85rem;color:var(--muted);line-height:1.45}
+.setups b{display:block;font-size:1.1rem;color:var(--cyan);font-weight:800;margin-bottom:2px}
 .chapters{display:grid;gap:22px}
 .ch{position:relative;padding:28px 28px 26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
 .ch .yr{font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--cyan)}
